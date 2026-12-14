@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Niño Bernard Mira | BSIT Student &amp; Web Developer</title>
+  <meta name="description" content="Portfolio of Nino Bernard Mira, a BSIT student at Caraga State University building web projects with HTML, CSS, and JavaScript.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#home" class="brand">Niño Mira</a>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#certificate">Certificate</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><button class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode">Dark</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <img src="images/profile.jpg" alt="Portrait of Nino Bernard Mira" class="avatar" width="260" height="260">
+        <div class="hero-text">
+          <p class="kicker">Hello, I'm</p>
+          <h1>Niño Bernard Mira</h1>
+          <p class="role">BSIT Student and Aspiring Web Developer</p>
+          <p class="tagline">I build simple and responsive websites</p>
+          <a href="#projects" class="btn">View my projects</a>
+          <a href="#contact" class="btn btn-ghost">Contact me</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="container narrow">
+        <h2>About Me</h2>
+        <p>I am an Information Technology student at Caraga State University. I enjoy turning ideas into working web pages.</p>
+        <p>My background is in web development, database design, and basic information security through my coursework. Outside the classroom I edit and shoot videos, and I design infographics and social media posts.</p>
+        <h3>Interests</h3>
+        <p>Front-end development, 3D on the web (Three.js and A-Frame), video editing, and graphic design.</p>
+        <h3>Goals</h3>
+        <p>I want to graduate with a strong foundation in web systems, build a portfolio of real projects, and start my career as a front-end or full-stack developer.</p>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section alt">
+      <div class="container narrow">
+        <h2>Education</h2>
+        <ul class="timeline">
+          <li>
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p class="meta">Caraga State University, College of Computing and Information Sciences &middot; 2024 &ndash; Present</p>
+            <p>Coursework covers web systems and technologies, advanced database management, information assurance and security, and 3D web development.</p>
+          </li>
+          <li>
+            <h3>Senior High School</h3>
+            <p class="meta">Campo National High School &middot; 2018 &ndash; 2024</p>
+            <p>General Academic Strand (GAS) and a one-line description here.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- WORK EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="container narrow">
+        <h2>Work Experience</h2>
+        <ul class="timeline">
+          <li>
+            <h3>Freelance Video Editor and Videographer</h3>
+            <p class="meta">Self-employed &middot; 20XX &ndash; Present</p>
+            <p>Shot and edited a short film and other video projects, handling filming, cutting, sound, and final export.</p>
+          </li>
+          <li>
+            <h3>Graphic Design and Social Media Content</h3>
+            <p class="meta">School and organization projects &middot; 20XX &ndash; Present</p>
+            <p>Designed infographics and teaser posts for events, including an exhibition promotion for the Drum and Lyre Corps.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="grid">
+          <article class="card">
+            <img src="images/project-calculator.png" alt="Screenshot of the on-screen calculator project" loading="lazy" width="400" height="250">
+            <div class="card-body">
+              <h3>On-Screen Calculator</h3>
+              <p>A calculator built with HTML, CSS, and JavaScript that evaluates expressions without using eval().</p>
+              <p class="tags">HTML &middot; CSS &middot; JavaScript</p>
+              <div class="card-links">
+                <a href="https://odin-calculator-opal.vercel.app" target="_blank" rel="noopener">Live demo</a>
+                <a href="https://github.com/ninobernardmira-dot/odin-Calculator.git" target="_blank" rel="noopener">View on GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/project-etch-a-sketch.png" alt="Screenshot of the Etch-a-Sketch drawing project" loading="lazy" width="400" height="250">
+            <div class="card-body">
+              <h3>Etch-a-Sketch</h3>
+              <p>A browser-based Etch-a-Sketch built with HTML, CSS, and vanilla JavaScript. Hover over a flexbox grid to draw with random colors that progressively darken, and resize the grid from 1 to 100 squares per side.</p>
+              <p class="tags">HTML &middot; CSS &middot; JavaScript</p>
+              <div class="card-links">
+                <a href="https://etch-a-sketch-chi-eight.vercel.app" target="_blank" rel="noopener">Live demo</a>
+                <a href="https://github.com/ninobernardmira-dot/odin-Etch-a-Sketch.git" target="_blank" rel="noopener">View on GitHub</a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <img src="images/Retrieva.png" alt="Screenshot of the Retrieva lost and found login page" loading="lazy" width="400" height="250">
+            <div class="card-body">
+              <h3>Retrieva: Lost and Found</h3>
+              <p>A lost and found web system where users log in to report and look for lost items.</p>
+              <p class="tags">HTML &middot; CSS &middot; JavaScript</p>
+              <div class="card-links">
+                <a href="https://lost-and-found-one-wine.vercel.app" target="_blank" rel="noopener">Live demo</a>
+                <a href="https://github.com/ninobernardmira-dot/lost-and-found.git" target="_blank" rel="noopener">View on GitHub</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="container narrow">
+        <h2>Skills</h2>
+        <h3>Technical</h3>
+        <ul class="chips">
+          <li>HTML5</li><li>CSS3</li><li>JavaScript</li><li>MySQL</li><li>Git and GitHub</li><li>VS Code</li>
+        </ul>
+        <h3>Creative</h3>
+        <ul class="chips">
+          <li>Video Editing</li><li>Videography</li><li>Canva</li><li>Graphic Design</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- SOLOLEARN CERTIFICATE -->
+    <section id="certificate" class="section alt">
+      <div class="container narrow">
+        <h2>SoloLearn Completion Certificate</h2>
+        <figure class="cert">
+          <img src="images/sololearn-certificate-HTML.jpg" alt="SoloLearn course completion certificate of Nino Bernard Mira" loading="lazy" width="800" height="560">
+          <figcaption>Certificate of completion from SoloLearn. <a href="https://www.sololearn.com/" target="_blank" rel="noopener">Verify on SoloLearn</a></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+      <div class="container narrow">
+        <h2>Contact</h2>
+        <p>Have a project or an opportunity in mind? Send me a message.</p>
+        <form id="contactForm" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5"></textarea>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+          <button type="submit" class="btn">Send message</button>
+        </form>
+        <p class="links">
+          <a href="mailto:your.email@example.com">your.email@example.com</a> &middot;
+          <a href="https://github.com/YOUR-USERNAME" target="_blank" rel="noopener">GitHub</a> &middot;
+          <a href="https://www.linkedin.com/in/YOUR-USERNAME" target="_blank" rel="noopener">LinkedIn</a>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>Niño Bernard Mira</strong> &middot; BSIT Portfolio</p>
+      <p>&copy; <span id="year">2026</span> Niño Bernard Mira. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
