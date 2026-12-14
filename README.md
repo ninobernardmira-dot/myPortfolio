@@ -2,7 +2,7 @@
 
 A responsive personal portfolio website for **IT110 Web Systems and Technologies** at Caraga State University (College of Computing and Information Sciences). It presents my background, education, work experience, projects, skills, and SoloLearn certificate in one simple page.
 
-**Live site:** https://YOUR-SITE.vercel.app
+**Live site:** https://nino-mira-myportfolio.vercel.app/
 
 ## Summary
 
