@@ -215,6 +215,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 .cert figcaption { margin-top: 1rem; color: var(--ink-soft); font-size: .95rem; }
 
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
 /* ---------- Contact form ---------- */
 form {
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
