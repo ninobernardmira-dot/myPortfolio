@@ -104,6 +104,17 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
   font-family: var(--font-head); font-weight: 700; font-size: 1.25rem;
   color: var(--primary); text-decoration: none;
 }
+.brand { display: inline-flex; align-items: center; gap: .6rem; }
+.brand-mark {
+  display: grid; place-items: center;
+  width: 36px; height: 36px; border-radius: 50%;
+  background: linear-gradient(135deg, var(--blue), var(--pink));
+  color: #1d2742; font-size: 1.1rem; line-height: 1;
+  transition: transform .3s;
+}
+.brand:hover .brand-mark { transform: rotate(-12deg) scale(1.08); }
+.brand-name { font-size: 1.4rem; letter-spacing: .02em; }
+.brand-dot { color: var(--pink); }
 .nav-links { display: flex; align-items: center; gap: 1.3rem; list-style: none; margin: 0; padding: 0; }
 .nav-links a {
   color: var(--nav-ink); text-decoration: none; font-weight: 600; font-size: .95rem;
